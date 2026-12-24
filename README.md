@@ -1,4 +1,4 @@
-# automated-answer-sheet-evaluation
+# Automated-answer-sheet-evaluation
 AI-powered handwritten answer sheet evaluation using OCR and NLP.
 # Automated Evaluation of Handwritten Student Answer Sheets
 
