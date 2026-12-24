@@ -1,0 +1,8 @@
+streamlit
+PyMuPDF
+python-docx
+pandas
+Pillow
+google-cloud-vision
+google-auth
+sentence-transformers
